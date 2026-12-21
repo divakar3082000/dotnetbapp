@@ -1,0 +1,230 @@
+.orders-container {
+    background-color: #fff8f2c3;
+    min-height: 100vh;
+    padding: 60px 20px;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .orders-content {
+    width: 100%;
+    max-width: 900px;
+  }
+  
+  .orders-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #5c3d2e;
+    margin-bottom: 40px;
+  }
+  
+  .no-orders {
+    text-align: center;
+    color: #4b2e2e;
+    font-size: 1.2rem;
+    padding: 20px;
+  }
+  
+  .order-card {
+    background-color: #fff;
+    border: 1px solid #e0d2c0;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 12px rgba(90, 60, 40, 0.1);
+    padding: 20px;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .order-card:hover {
+    box-shadow: 0 8px 16px rgba(90, 60, 40, 0.15);
+  }
+  
+  .order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+  }
+  
+  .order-id {
+    font-weight: 600;
+    color: #5c3d2e;
+  }
+  
+  .order-id span {
+    font-weight: normal;
+    color: #333;
+  }
+  
+  .order-date {
+    color: #777;
+    font-size: 0.9rem;
+  }
+  
+  .order-status-box {
+    display: flex;
+    align-items: center;
+  }
+  
+  .status {
+    background-color: #d2691e;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+  
+  .order-items {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+  }
+  
+  .order-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .item-name {
+    color: #4b2e2e;
+    font-weight: 500;
+  }
+
+  .item-description{
+    color: grey;
+    font-size: small;
+  }
+  
+  .item-qty {
+    color: #777;
+  }
+  
+  .order-footer {
+    text-align: right;
+    margin-top: 10px;
+  }
+  
+  .order-total {
+    font-weight: bold;
+    color: #5c3d2e;
+    font-size: 1.1rem;
+  }
+  
+
+  .cancel-button {
+    background-color: #e74c3c; /* Red color */
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .cancel-button:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+  }
+  
+  .cancel-button:focus {
+    outline: none;
+  }
+
+ /* Modal Overlay */
+.cancel-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal Box */
+.modal-box {
+  background-color: #fffdfb; /* Soft beige background */
+  border-radius: 10px;
+  padding: 24px 30px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Modal Title */
+.modal-box h3 {
+  font-size: 20px;
+  color: #5c3d2e; /* Dark brown */
+  margin-bottom: 10px;
+}
+
+/* Modal Description */
+.modal-box p {
+  font-size: 14.5px;
+  color: #6b4b3e; /* Medium brown */
+  margin-bottom: 20px;
+}
+
+/* Modal Actions */
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Cancel Button */
+.cancel-btn,
+.confirm-btn {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cancel-btn {
+  background-color: #e0cfc2; /* Soft tan */
+  color: #5c3d2e; /* Dark brown */
+}
+
+.cancel-btn:hover {
+  background-color: #cfb7a4; /* Slightly darker tan */
+}
+
+/* Confirm Button */
+.confirm-btn {
+  background-color: #d2691e; /* Warm orange */
+  color: white;
+}
+
+.confirm-btn:hover {
+  background-color: #b35817; /* Darker orange */
+}
+
+/* Close Button (Optional) */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: transparent;
+  border: none;
+  color: #5c3d2e;
+  font-size: 20px;
+  cursor: pointer;
+}
+.close-btn:hover {
+  color: #d2691e; /* Warm orange on hover */
+}

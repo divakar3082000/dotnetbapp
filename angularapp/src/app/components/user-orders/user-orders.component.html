@@ -1,0 +1,52 @@
+<div class="orders-container">
+    <div class="orders-content">
+      <h2 class="orders-title">My Orders</h2>
+  
+      <div *ngIf="orders.length === 0" class="no-orders">
+        <p>No orders found.</p>
+      </div>
+  
+      <div *ngFor="let order of orders" class="order-card">
+        <div class="order-header">
+          <div>
+            <p class="order-id">Order ID: <span>{{ order.id }}</span></p>
+            <p class="order-date">Date: {{ order.orderDate | date }}</p>
+          </div>
+          <div class="order-status-box">
+            <span class="status">{{ order.status }}</span>
+          </div>
+        </div>
+  
+        <div class="order-items">
+          <div *ngFor="let item of order.orderItems" class="order-item">
+            <div class="item-details">
+              <p class="item-name">{{ item.brownie.name }}</p>
+              <p class="item-description">{{ item.brownie.description }}</p>
+              <p class="item-qty">Qty: {{ item.quantity }}</p>
+            </div>
+          </div>
+        </div>
+  
+        <div class="order-footer">
+          <!-- Cancel button shown for pending orders -->
+          <button *ngIf="order.status === 'Pending'" (click)="cancelOrder(order.id)" class="cancel-button">
+            Cancel Order
+          </button>
+          <p class="order-total">Total Amount: ₹{{ order.totalAmount }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+<!-- Confirmation Popup -->
+<div *ngIf="showCancelModal" class="cancel-modal-overlay">
+  <div class="modal-box">
+    <h3>Are you sure you want to cancel this order?</h3>
+    <p>This action cannot be undone, and the order will be removed from your list.</p>
+    <div class="modal-actions">
+      <button (click)="cancelOrderConfirm()" class="confirm-btn">Yes, Cancel</button>
+      <button (click)="cancelOrderCancel()" class="cancel-btn">No, Keep it</button>
+    </div>
+  </div>
+</div>

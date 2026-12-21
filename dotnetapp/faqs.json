@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "category": "Account",
+    "question": "How do I create an account on Brownie Bliss?",
+    "answer": "Click 'Sign Up' and enter your name, email, and password. Once registered you can log in and start ordering brownies. Your login is secured with a JWT token."
+  },
+  {
+    "id": 2,
+    "category": "Account",
+    "question": "How do I log in?",
+    "answer": "Click 'Login', enter your registered email and password, and submit. Based on your role you'll land on the customer storefront or, for admins, the management dashboard."
+  },
+  {
+    "id": 3,
+    "category": "Account",
+    "question": "What is the difference between the Admin and User roles?",
+    "answer": "Admins manage the brownie catalog (add, edit, delete items and stock) and view all orders and feedback. Users (customers) browse brownies, place orders, track their orders, and leave feedback."
+  },
+  {
+    "id": 4,
+    "category": "Account",
+    "question": "I forgot my password. What should I do?",
+    "answer": "For your security we cannot view your password. Please contact Brownie Bliss support to have your account access reset."
+  },
+  {
+    "id": 5,
+    "category": "Products",
+    "question": "What kinds of brownies do you sell?",
+    "answer": "Our menu features a variety of freshly baked brownies, each with a name, description, price, and image. Browse the storefront to see the full range and current availability."
+  },
+  {
+    "id": 6,
+    "category": "Products",
+    "question": "How do I know if a brownie is in stock?",
+    "answer": "Each brownie shows its available stock count. If an item is out of stock its stock count is zero and it cannot be added to your cart until it is restocked."
+  },
+  {
+    "id": 7,
+    "category": "Products",
+    "question": "How much do the brownies cost?",
+    "answer": "Every brownie lists its price on its card. Your order total is calculated automatically from the price and quantity of each item you add."
+  },
+  {
+    "id": 8,
+    "category": "Products",
+    "question": "Are there eggless or allergen-friendly options?",
+    "answer": "Ingredient and allergen details are shown in each brownie's description. Please read the description carefully, and contact support if you have a specific dietary question before ordering."
+  },
+  {
+    "id": 9,
+    "category": "Ordering",
+    "question": "How do I place an order?",
+    "answer": "Browse the brownies, add the ones you want to your cart with a quantity, and check out. An order is created with your items, the total amount, and an initial status of 'Pending'."
+  },
+  {
+    "id": 10,
+    "category": "Ordering",
+    "question": "Can I order more than one type of brownie at once?",
+    "answer": "Yes. Each order can contain multiple order items, and each item has its own brownie and quantity. The order total is the sum of all items."
+  },
+  {
+    "id": 11,
+    "category": "Ordering",
+    "question": "How is my order total calculated?",
+    "answer": "The total amount is the sum of each item's price multiplied by its quantity across all brownies in your order. You can review the total before confirming checkout."
+  },
+  {
+    "id": 12,
+    "category": "Ordering",
+    "question": "How do I view my past orders?",
+    "answer": "Open 'My Orders' from the menu to see your order history, including the order date, items, total amount, and current status."
+  },
+  {
+    "id": 13,
+    "category": "Ordering",
+    "question": "What do the order statuses mean?",
+    "answer": "A new order starts as 'Pending'. Admins update the status as your order is processed (for example Confirmed, Shipped, or Delivered), and the change is reflected in your order history."
+  },
+  {
+    "id": 14,
+    "category": "Ordering",
+    "question": "Can I cancel my order?",
+    "answer": "Orders can usually be cancelled while they are still 'Pending'. Once an order has been processed for delivery it can no longer be cancelled. Contact support for help with a specific order."
+  },
+  {
+    "id": 15,
+    "category": "Payment",
+    "question": "What payment methods are accepted?",
+    "answer": "At checkout you can pay using the supported online payment options. Your order is confirmed once payment succeeds, and the amount charged matches your order total."
+  },
+  {
+    "id": 16,
+    "category": "Payment",
+    "question": "Is my payment information secure?",
+    "answer": "Yes. Payments are processed securely and Brownie Bliss does not store your card details. All requests are authenticated and transmitted over a secure connection."
+  },
+  {
+    "id": 17,
+    "category": "Payment",
+    "question": "How do refunds work?",
+    "answer": "If an order is cancelled or an item is unavailable, the applicable amount is refunded to your original payment method. Refund timing depends on your bank or payment provider."
+  },
+  {
+    "id": 18,
+    "category": "Delivery",
+    "question": "How long does delivery take?",
+    "answer": "Delivery time depends on your location. After your order is confirmed, its status updates as it is prepared and dispatched, and you can follow along from your order history."
+  },
+  {
+    "id": 19,
+    "category": "Delivery",
+    "question": "Do you deliver to my area?",
+    "answer": "Enter your delivery address at checkout to confirm serviceability. If delivery is unavailable for your location you'll be notified before the order is placed."
+  },
+  {
+    "id": 20,
+    "category": "Feedback",
+    "question": "How do I leave feedback?",
+    "answer": "Open the Feedback section, write your comments in the feedback form, and submit. Your feedback is saved with the current date and helps us improve our brownies and service."
+  },
+  {
+    "id": 21,
+    "category": "Feedback",
+    "question": "Who can see my feedback?",
+    "answer": "Admins review all feedback submitted by customers to improve Brownie Bliss. As a customer you provide the feedback text and it is linked to your account."
+  },
+  {
+    "id": 22,
+    "category": "Support",
+    "question": "How can I contact Brownie Bliss support?",
+    "answer": "You can reach our support team by email at support@browniebliss.example.com. Please include your account email and order number (if any) so we can assist you quickly."
+  },
+  {
+    "id": 23,
+    "category": "Support",
+    "question": "The website shows an error or won't load. What should I do?",
+    "answer": "First refresh the page and make sure you are logged in. If the problem continues, log out and back in or clear your browser cache. If it still fails, contact support with a screenshot."
+  }
+]

@@ -1,0 +1,45 @@
+<!-- Floating launcher button -->
+<button class="chatbot-fab" (click)="toggle()" [attr.aria-label]="open ? 'Close chat' : 'Open chat'">
+  <span *ngIf="!open">💬</span>
+  <span *ngIf="open">✕</span>
+</button>
+
+<!-- Chat window -->
+<div class="chatbot-window" *ngIf="open">
+  <div class="chatbot-header">
+    <div>
+      <h3>Brownie Bliss Assistant</h3>
+      <p>Powered by Gemini · FAQ semantic search</p>
+    </div>
+    <button class="chatbot-clear" type="button" (click)="clearConversation()" title="Clear conversation">
+      Clear
+    </button>
+  </div>
+
+  <div class="chatbot-messages">
+    <div *ngFor="let m of messages" class="chatbot-row" [class.right]="m.sender === 'user'">
+      <div class="chatbot-bubble" [class.user]="m.sender === 'user'" [class.bot]="m.sender === 'bot'">
+        {{ m.text }}
+      </div>
+      <div class="chatbot-meta" *ngIf="m.meta">{{ m.meta }}</div>
+    </div>
+
+    <div class="chatbot-row" *ngIf="loading">
+      <div class="chatbot-bubble bot typing">…</div>
+    </div>
+
+    <div #scrollAnchor></div>
+  </div>
+
+  <form class="chatbot-composer" (ngSubmit)="send()">
+    <input
+      type="text"
+      name="chatInput"
+      placeholder="Type your question..."
+      autocomplete="off"
+      [(ngModel)]="input"
+      [disabled]="loading"
+    />
+    <button type="submit" [disabled]="loading || !input.trim()">Send</button>
+  </form>
+</div>
